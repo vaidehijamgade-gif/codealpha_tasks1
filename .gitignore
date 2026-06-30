@@ -1,0 +1,12 @@
+# Compile output directories
+*.class
+bin/
+out/
+
+# Persistent data storage files
+portfolio_data.txt
+hotel_data.txt
+
+# OS system files
+.DS_Store
+Thumbs.db
